@@ -5,7 +5,7 @@ permalink: /cv/
 ---
 # Curriculum Vitae
 
-[Download my CV]({{ "/workspaces/portfolio/assets/IsabellaSabatino_Resume.pdf" | relative_url }}) in PDF format.
+[Download my CV]({ "/workspaces/portfolio/assets/IsabellaSabatino_Resume.pdf" | relative_url }) in PDF format.
 
 
 ---
