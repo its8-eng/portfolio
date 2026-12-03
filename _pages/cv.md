@@ -5,7 +5,7 @@ permalink: /cv/
 ---
 # Curriculum Vitae
 
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
+[Download my CV]({{ "/workspaces/portfolio/assets/IsabellaSabatino_Resume.pdf" | relative_url }}) in PDF format.
 
 
 ---
@@ -18,14 +18,14 @@ One or two sentences: what you are studying, and what you are looking for next.
 ## Education
 - **Cornell University**  
   *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  Graduation: May, 2029
 
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+- **Software:** Inventor, SAP, Onshape, SolidWorks, ANSYS  
+- **Programming:** Python, Java  
+- **Tools:** 3D Printing, CNC Milling, Lathe  
 
 ---
 
